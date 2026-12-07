@@ -44,7 +44,7 @@
     "Docker Architecture": "AMD64",
     "Apptainer": "https://models-sif.s3.eu-north-1.amazonaws.com/eos59rr_v1.sif",
     "Model Size": 385.0,
-    "Environment Size": 1087.0,
+    "Environment Size": 1086.0,
     "Image Size": 750.4,
     "Computational Performance 1": 34.33,
     "Computational Performance 2": 26.35,
