@@ -29,16 +29,16 @@ Last packaged on 2026-11-17.
 Below are the **Output Columns** of the model:
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| row_00_col_00 | integer |  | Row index 0 and column index 0 from the BIDD MolMap fingerprint |
-| row_00_col_01 | integer |  | Row index 0 and column index 1 from the BIDD MolMap fingerprint |
-| row_00_col_02 | integer |  | Row index 0 and column index 2 from the BIDD MolMap fingerprint |
-| row_00_col_03 | integer |  | Row index 0 and column index 3 from the BIDD MolMap fingerprint |
-| row_00_col_04 | integer |  | Row index 0 and column index 4 from the BIDD MolMap fingerprint |
-| row_00_col_05 | integer |  | Row index 0 and column index 5 from the BIDD MolMap fingerprint |
-| row_00_col_06 | integer |  | Row index 0 and column index 6 from the BIDD MolMap fingerprint |
-| row_00_col_07 | integer |  | Row index 0 and column index 7 from the BIDD MolMap fingerprint |
-| row_00_col_08 | integer |  | Row index 0 and column index 8 from the BIDD MolMap fingerprint |
-| row_00_col_09 | integer |  | Row index 0 and column index 9 from the BIDD MolMap fingerprint |
+| row_00_col_00 | integer | high | Row index 0 and column index 0 from the BIDD MolMap fingerprint |
+| row_00_col_01 | integer | high | Row index 0 and column index 1 from the BIDD MolMap fingerprint |
+| row_00_col_02 | integer | high | Row index 0 and column index 2 from the BIDD MolMap fingerprint |
+| row_00_col_03 | integer | high | Row index 0 and column index 3 from the BIDD MolMap fingerprint |
+| row_00_col_04 | integer | high | Row index 0 and column index 4 from the BIDD MolMap fingerprint |
+| row_00_col_05 | integer | high | Row index 0 and column index 5 from the BIDD MolMap fingerprint |
+| row_00_col_06 | integer | high | Row index 0 and column index 6 from the BIDD MolMap fingerprint |
+| row_00_col_07 | integer | high | Row index 0 and column index 7 from the BIDD MolMap fingerprint |
+| row_00_col_08 | integer | high | Row index 0 and column index 8 from the BIDD MolMap fingerprint |
+| row_00_col_09 | integer | high | Row index 0 and column index 9 from the BIDD MolMap fingerprint |
 
 _10 of 1332 columns are shown_
 ### Source and Deployment
